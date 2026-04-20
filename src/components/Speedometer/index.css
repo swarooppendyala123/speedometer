@@ -1,0 +1,53 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background-color: #07080c;
+}
+
+.heading {
+  font-family: 'Roboto';
+  font-size: 40px;
+  color: #ffffff;
+}
+.title {
+  font-family: 'Roboto';
+  font-size: 28px;
+  color: #ffffff;
+}
+
+.des {
+  font-family: 'Roboto';
+  font-size: 20px;
+  color: #ffffff;
+}
+
+.button {
+  font-size: 16px;
+  font-weight: 400;
+  font-family: 'Roboto';
+  color: white;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  padding-right: 15px;
+  padding-left: 15px;
+  margin: 8px;
+  border-radius: 4px;
+}
+
+.image {
+  height: 120px;
+  width: 200px;
+}
+
+.acc-btn {
+  background-color: #0b69ff;
+  border: none;
+}
+
+.br-btn {
+  background-color: transparent;
+  border-color: #ffffff;
+}
